@@ -14,7 +14,6 @@ In onder to install this dependencies you need to install:
 ### Steps
 
 1. clone this repository: https://github.com/Sezzh/tifis_platform/
-
 2. run the nt_dev.sh script
 ```sh
 $ ./nt_dev.sh
