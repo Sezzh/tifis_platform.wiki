@@ -19,7 +19,6 @@ In onder to install this dependencies you need to install:
 ```sh
 $ ./nt_dev.sh
 ```
-
 3. Time to config the database. This project use postgreSQL 9.4.4. Inside psql you have to entry this commands:
 ```sh
 $ CREATE DATABASE myproject;
