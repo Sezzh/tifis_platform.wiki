@@ -14,19 +14,38 @@ In onder to install this dependencies you need to install:
 ### Steps
 
 1. clone this repository: https://github.com/Sezzh/tifis_platform/
-2. run the nt_dev.sh script
-```sh
-$ ./nt_dev.sh
-```
-3. Time to config the database. This project use postgreSQL 9.4.4. Inside psql you have to entry this commands:
-```sh
-$ CREATE DATABASE myproject;
-$ CREATE USER myprojectuser WITH PASSWORD 'password';
-$ ALTER ROLE myprojectuser SET client_encoding TO 'utf8';
-$ ALTER ROLE myprojectuser SET default_transaction_isolation TO 'read committed';
-$ ALTER ROLE myprojectuser SET timezone TO 'UTC';
-$ GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
+
+2. Change to develop branch with git
+  ```sh
+git checkout develop
 ```
 
- 
- 
+3. run the nt_dev.sh script
+
+  ```sh
+./nt_dev.sh
+```
+
+4. Time to configure the database. This project use postgreSQL 9.4.4. Inside psql you have to enter this commands:
+  ```sql
+CREATE DATABASE myproject;
+CREATE USER myprojectuser WITH PASSWORD 'password';
+ALTER ROLE myprojectuser SET client_encoding TO 'utf8';
+ALTER ROLE myprojectuser SET default_transaction_isolation TO 'read committed';
+ALTER ROLE myprojectuser SET timezone TO 'UTC';
+GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
+```
+
+5. The translation configuration. In order to make .po files in Windows you have to run the: translation_nt.sh script with admin privileges on windows git bash.
+
+  ```sh
+./translation_nt.sh
+```
+6. after run the script we are going to have a "__gettext-utils__" folder into our "__program files (x86)__" folder, and now just add that path to your environment variables
+
+  ```sh
+C:\Program Files (x86)\gettext-utils\bin
+```
+
+With this you are ready to develop more stuff for this project.
+Enjoy! :+1: 
