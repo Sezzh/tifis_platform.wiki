@@ -8,19 +8,19 @@ In order to install the project for develop purpose you need to follow this guid
 
 ### Requirements
 
-In onder to install this dependencies you need to install:
+In order to install these dependencies, you have to accomplish this requirements:
 * git for windows: http://www.git-scm.com/
 
 ### Steps
 
 1. clone this repository: https://github.com/Sezzh/tifis_platform/
 
-2. Change to develop branch with git
+2. Change to develop branch with git.
   ```sh
 git checkout develop
 ```
 
-3. run the nt_dev.sh script
+3. run the nt_dev.sh script.
 
   ```sh
 ./nt_dev.sh
@@ -41,7 +41,7 @@ GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
   ```sh
 ./translation_nt.sh
 ```
-6. after run the script we are going to have a "__gettext-utils__" folder into our "__program files (x86)__" folder, and now just add that path to your environment variables
+6. after run the script we are going to have a "__gettext-utils__" folder into our "__program files (x86)__" folder, and now just add that path to your environment variables.
 
   ```sh
 C:\Program Files (x86)\gettext-utils\bin
