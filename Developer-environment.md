@@ -49,3 +49,38 @@ C:\Program Files (x86)\gettext-utils\bin
 
 With this you are ready to develop more stuff for this project.
 Enjoy! :+1: 
+
+
+## GNU/Linux user installation
+
+### Requirements
+
+In order to install these dependencies, you have to accomplish this requirements:
+* git for Linux: http://www.git-scm.com/
+
+### Steps
+
+1. clone this repository: https://github.com/Sezzh/tifis_platform/
+
+2. Change to develop branch with git.
+  ```sh
+git checkout develop
+```
+
+3. run the unix_dev.sh script.
+
+  ```sh
+./unix_dev.sh
+```
+
+4. Time to configure the database. This project use postgreSQL 9.4.4. Inside psql you have to enter this commands:
+  ```sql
+CREATE DATABASE myproject;
+CREATE USER myprojectuser WITH PASSWORD 'password';
+ALTER ROLE myprojectuser SET client_encoding TO 'utf8';
+ALTER ROLE myprojectuser SET default_transaction_isolation TO 'read committed';
+ALTER ROLE myprojectuser SET timezone TO 'UTC';
+GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
+```
+
+With this you are ready to develop more stuff for this project.
