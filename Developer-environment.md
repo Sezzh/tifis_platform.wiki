@@ -50,6 +50,7 @@ C:\Program Files (x86)\gettext-utils\bin
 With this you are ready to develop more stuff for this project.
 Enjoy! :+1: 
 
+***
 
 ## GNU/Linux user installation
 
@@ -67,13 +68,19 @@ In order to install these dependencies, you have to accomplish this requirements
 git checkout develop
 ```
 
-3. run the unix_dev.sh script.
+3. grant permissions to the file unix_dev.sh
+
+  ```sh
+ sudo chmod 775 unix_dev.sh
+```
+
+4. run the unix_dev.sh script.
 
   ```sh
 ./unix_dev.sh
 ```
 
-4. Time to configure the database. This project use postgreSQL 9.4.4. Inside psql you have to enter this commands:
+5. Time to configure the database. This project use postgreSQL 9.4.4. Inside psql you have to enter this commands:
   ```sql
 CREATE DATABASE myproject;
 CREATE USER myprojectuser WITH PASSWORD 'password';
