@@ -13,14 +13,14 @@ Con el fin de instalar estas dependencias, usted debe cumplir estos requisitos:
 
 ### Pasos
 
-1. clone this repository: https://github.com/Sezzh/tifis_platform/
+1. Clone este repositorio: https://github.com/Sezzh/tifis_platform/
 
-2. Change to develop branch with git.
+2. Cambie a modo desarrollo con git.
   ```sh
 git checkout develop
 ```
 
-3. run the nt_dev.sh script.
+3. Ejecute el nt_dev.sh script.
 
   ```sh
 ./nt_dev.sh
