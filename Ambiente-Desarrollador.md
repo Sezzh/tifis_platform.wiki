@@ -91,4 +91,4 @@ GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
 ```
 
 Con esto, usted esta listo para desarrollar mas cosas en este proyecto.
-Disfrutelo. :+1: 
+Disfrutelo. 
