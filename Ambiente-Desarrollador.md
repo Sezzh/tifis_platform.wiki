@@ -63,7 +63,7 @@ Con el fin de instalar estas dependencias, usted debe cumplir estos requisitos:
 
 1. Clone este repositorio: https://github.com/Sezzh/tifis_platform/
 
-2.Cambie a modo desarrollo con git.
+2. Cambie a modo desarrollo con git.
   ```sh
 git checkout develop
 ```
