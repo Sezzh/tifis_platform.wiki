@@ -25,3 +25,29 @@ git checkout develop
   ```sh
 ./nt_dev.sh
 ```
+4. Ahora se configura la base de datos. Este proyecto utiliza postgreSQL 9.4.4. Dentro de psql usted debe introducir los siguientes comandos:
+  ```sql
+CREATE DATABASE myproject;
+CREATE USER myprojectuser WITH PASSWORD 'password';
+ALTER ROLE myprojectuser SET client_encoding TO 'utf8';
+ALTER ROLE myprojectuser SET default_transaction_isolation TO 'read committed';
+ALTER ROLE myprojectuser SET timezone TO 'UTC';
+GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
+```
+
+5. La configuración para la traducción. Para hacer archivos .po en Windows usted tiene que ejecutar: translation_nt.sh script con privilegios de administrador en la ventana de windows git.
+
+  ```sh
+./translation_nt.sh
+```
+6. Despues de ejecutar el script tendremos una carpeta "__gettext-utils__" dentro de la carpeta "__program files (x86)__"  que añade la ruta a sus variables de entorno.
+
+  ```sh
+C:\Program Files (x86)\gettext-utils\bin
+```
+
+Con esto, usted esta listo para desarrollar mas cosas en este proyecto.
+Disfrutelo.
+
+
+***
